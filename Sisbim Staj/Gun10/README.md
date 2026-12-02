@@ -1,4 +1,4 @@
-﻿# EF Core ve Kalıcı Müşteri API (MiniMaestroApi)
+﻿#   EF Core ve Kalıcı Müşteri API (MiniMaestroApi)
 
 Bu projede bellek içi veri yapısı yerine **Entity Framework Core + SQLite** entegrasyonu kullanılarak müşteri CRUD işlemleri diske kalıcı hale getirilmiştir.
 
