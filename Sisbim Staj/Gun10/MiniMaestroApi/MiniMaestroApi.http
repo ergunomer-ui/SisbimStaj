@@ -1,0 +1,11 @@
+@MiniMaestroApi_HostAddress = http://localhost:5089
+
+GET {{MiniMaestroApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{MiniMaestroApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
