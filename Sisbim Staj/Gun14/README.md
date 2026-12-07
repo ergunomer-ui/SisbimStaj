@@ -7,9 +7,3 @@ Bu çalışmada `MiniMaestroApi` (ASP.NET Core Minimal API + SQLite) ve `mini-ma
 - **Servis Katmanı (`src/services/projectsApi.js`, `src/services/tasksApi.js`):** Proje ve görev CRUD/durum istekleri `fetch` ve `async/await` ile yönetildi.
 - **Arayüz Bileşenleri (`src/components/ProjectSection.jsx`, `src/components/TaskSection.jsx`, `src/App.jsx`):** Müşteri dropdown filtresi, proje dropdown filtresi, seçili müşteri/projeye göre filtreleme, yeni proje/görev formları ve durum değişim kontrolleri siyah-beyaz tasarım diliyle entegre edildi.
 
-## Kontrol Listesi
-- [x] Proje ilişkisi (`CustomerId` FK)
-- [x] Görev ilişkisi (`ProjectId` FK)
-- [x] FK korunuyor (`PRAGMA foreign_keys = ON` + `ON DELETE CASCADE` + varlık kontrolü)
-- [x] Durum değişiyor (`Bekliyor` / `Devam Ediyor` / `Tamamlandı`)
-- [x] Filtre çalışıyor (Müşteri ve Proje dropdown filtreleri)
