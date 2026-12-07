@@ -1,4 +1,4 @@
-﻿const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+﻿const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5099";
 
 function normalizeCustomer(item) {
   return {
@@ -57,3 +57,15 @@ export async function createCustomer(payload) {
     throw err;
   }
 }
+
+export async function deleteCustomer(id) {
+  const res = await fetch("http://localhost:5099/api/customers/" + id, {
+method: "DELETE",
+});
+if (!res.ok) {
+throw new Error("Müşteri silinemedi");
+}
+return res.status === 204 ? null : res.json();
+}
+
+

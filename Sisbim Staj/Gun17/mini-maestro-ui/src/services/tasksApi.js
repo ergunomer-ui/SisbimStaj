@@ -1,4 +1,4 @@
-﻿const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+﻿const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5099";
 
 function normalizeTask(item) {
   return {
@@ -88,3 +88,16 @@ export async function updateTaskStatus(id, durum) {
     throw err;
   }
 }
+
+export async function updateTaskPriority(id, oncelik) {
+  const res = await fetch("http://localhost:5099/api/tasks/" + id + "/priority", {
+    method: "PATCH",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ oncelik }),
+  });
+  if (!res.ok) {
+    throw new Error("Görev önceliği güncellenemedi");
+  }
+  return res.json();
+}
+
