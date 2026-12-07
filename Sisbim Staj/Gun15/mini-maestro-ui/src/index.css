@@ -1,0 +1,515 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #ffffff;
+  color: #111111;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  border-bottom: 1px solid #d4d4d4;
+}
+
+.content {
+  display: flex;
+  min-height: calc(100vh - 50px);
+}
+
+.sidebar {
+  width: 200px;
+  border-right: 1px solid #d4d4d4;
+  padding: 16px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar button {
+  text-align: left;
+  padding: 8px 12px;
+  border: 1px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  cursor: pointer;
+}
+
+.sidebar button.active {
+  background: #111111;
+  color: #ffffff;
+}
+
+.main {
+  flex: 1;
+  padding: 24px;
+}
+
+.page-title h2 {
+  margin: 0 0 4px;
+}
+
+.page-title p {
+  margin: 0 0 20px;
+  color: #555555;
+}
+
+.cards {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.card {
+  border: 1px solid #111111;
+  padding: 16px 20px;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card__value {
+  font-size: 24px;
+}
+
+.card__hint {
+  color: #555555;
+}
+
+.customer-form {
+  border: 1px solid #111111;
+  background: #ffffff;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.customer-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.customer-form input,
+.customer-form select,
+.search-input {
+  padding: 8px 10px;
+  border: 1px solid #111111;
+  background: #ffffff;
+  color: #111111;
+}
+
+.error-text {
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  border: 1px solid #111111;
+  background: #f5f5f5;
+  color: #111111;
+  font-size: 13px;
+}
+
+.btn-primary {
+  padding: 8px 14px;
+  border: 1px solid #111111;
+  background: #111111;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.search-input {
+  flex: 1;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #d4d4d4;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+th {
+  background: #f5f5f5;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid #111111;
+  font-size: 12px;
+}
+
+.badge--active {
+  background: #111111;
+  color: #ffffff;
+}
+
+.badge--passive {
+  background: #ffffff;
+  color: #111111;
+}
+
+td button {
+  padding: 6px 10px;
+  border: 1px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  cursor: pointer;
+}
+
+td button:hover {
+  background: #111111;
+  color: #ffffff;
+}
+
+.actions-cell {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.confirm-group {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.btn-danger {
+  background: #111111;
+  color: #ffffff;
+}
+
+.empty-state {
+  border: 1px dashed #111111;
+  padding: 20px;
+  text-align: center;
+}
+
+.loading-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  padding: 16px;
+}
+
+.loading-dot {
+  width: 10px;
+  height: 10px;
+  background: #111111;
+  display: inline-block;
+  animation: pulse 0.9s infinite alternate;
+}
+
+@keyframes pulse {
+  from { opacity: 0.25; }
+  to { opacity: 1; }
+}
+
+.error-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #111111;
+  background: #f5f5f5;
+  color: #111111;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+}
+
+.error-banner button {
+  padding: 6px 12px;
+  border: 1px solid #111111;
+  background: #111111;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.module-box {
+  border: 1px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.module-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.module-header h3 {
+  margin: 0 0 4px 0;
+}
+
+.module-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #333333;
+}
+
+.filter-inline {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.875rem;
+}
+
+.inline-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.inline-form input[type="text"] {
+  flex: 1 1 240px;
+  padding: 8px 10px;
+  border: 1px solid #111111;
+  background: #ffffff;
+  color: #111111;
+}
+
+.inline-form select,
+.filter-inline select,
+td select {
+  padding: 8px 10px;
+  border: 1px solid #111111;
+  background: #ffffff;
+  color: #111111;
+}
+
+.row-selected {
+  background: #f2f2f2;
+}
+
+.empty-state {
+  border: 1px dashed #111111;
+  padding: 14px;
+  color: #333333;
+  font-size: 0.9rem;
+}
+import { useEffect, useState } from "react";
+import Header from "./components/Header";
+import Sidebar from "./components/Sidebar";
+import DashboardCard from "./components/DashboardCard";
+import CustomerForm from "./components/CustomerForm";
+import CustomerList from "./components/CustomerList";
+import ProjectSection from "./components/ProjectSection";
+import TaskSection from "./components/TaskSection";
+import PageTitle from "./components/PageTitle";
+import { getCustomers, createCustomer, deleteCustomer } from "./services/customerApi";
+import { getProjects, createProject, updateProjectStatus } from "./services/projectsApi";
+import { getTasks, createTask, updateTaskStatus } from "./services/tasksApi";
+
+export default function App() {
+  const [selectedMenu, setSelectedMenu] = useState("Özet");
+  const [customers, setCustomers] = useState([]);
+  const [projects, setProjects] = useState([]);
+  const [tasks, setTasks] = useState([]);
+
+  const [selectedCustomerId, setSelectedCustomerId] = useState(null);
+  const [selectedProjectId, setSelectedProjectId] = useState(null);
+  const [statusFilter, setStatusFilter] = useState("Tümü");
+
+  const [isLoading, setIsLoading] = useState(true);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [apiError, setApiError] = useState("");
+  const [searchQuery, setSearchQuery] = useState("");
+  const [pendingDeleteId, setPendingDeleteId] = useState(null);
+
+  async function loadAllData() {
+    setIsLoading(true);
+    setApiError("");
+    try {
+      const [customersData, projectsData, tasksData] = await Promise.all([
+        getCustomers(),
+        getProjects(),
+        getTasks()
+      ]);
+
+      setCustomers(customersData);
+      setProjects(projectsData);
+      setTasks(tasksData);
+
+      setSelectedCustomerId((prev) => {
+        if (prev && customersData.some((c) => Number(c.id) === Number(prev))) {
+          return prev;
+        }
+        return customersData.length > 0 ? customersData[0].id : null;
+      });
+
+      setSelectedProjectId((prev) => {
+        if (prev && projectsData.some((p) => Number(p.id) === Number(prev))) {
+          return prev;
+        }
+        return projectsData.length > 0 ? projectsData[0].id : null;
+      });
+    } catch (err) {
+      setApiError(err.message || "Veriler API üzerinden yüklenemedi.");
+    } finally {
+      setIsLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    loadAllData();
+  }, []);
+
+  function handleSelectCustomer(customerId) {
+    setSelectedCustomerId(customerId);
+
+    if (customerId) {
+      const customerProjects = projects.filter(
+        (p) => Number(p.customerId) === Number(customerId)
+      );
+      if (customerProjects.length > 0) {
+        const stillValid = customerProjects.some(
+          (p) => Number(p.id) === Number(selectedProjectId)
+        );
+        if (!stillValid) {
+          setSelectedProjectId(customerProjects[0].id);
+        }
+      } else {
+        setSelectedProjectId(null);
+      }
+    }
+  }
+
+  async function handleAddCustomer(newCustomerPayload) {
+    setIsSubmitting(true);
+    setApiError("");
+    try {
+      const created = await createCustomer(newCustomerPayload);
+      setCustomers((prev) => [created, ...prev]);
+      setSelectedCustomerId(created.id);
+    } catch (err) {
+      setApiError(err.message || "Müşteri eklenemedi.");
+      throw err;
+    } finally {
+      setIsSubmitting(false);
+    }
+  }
+
+  async function handleAddProject(newProjectPayload) {
+    setIsSubmitting(true);
+    setApiError("");
+    try {
+      const created = await createProject(newProjectPayload);
+      setProjects((prev) => [created, ...prev]);
+      setSelectedCustomerId(created.customerId);
+      setSelectedProjectId(created.id);
+    } catch (err) {
+      setApiError(err.message || "Proje eklenemedi.");
+      throw err;
+    } finally {
+      setIsSubmitting(false);
+    }
+  }
+
+  async function handleChangeProjectStatus(projectId, nextStatus) {
+    setApiError("");
+    try {
+      await updateProjectStatus(projectId, nextStatus);
+      setProjects((prev) =>
+        prev.map((p) => (Number(p.id) === Number(projectId) ?
+
+cd "C:\Users\ergun\OneDrive\Belgeler\GitHub\SisbimStaj\SisbimStaj\Sisbim Staj\Gun15\mini-maestro-ui"
+
+@'
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.filter-group {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px dashed #111111;
+  background: #fafafa;
+  padding: 16px;
+  color: #111111;
+  font-size: 0.9rem;
+}
+
+.empty-state span {
+  color: #444444;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 900px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .module-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    flex-direction: column;
+  }
+
+  .inline-form {
+    flex-direction: column;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
